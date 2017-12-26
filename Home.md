@@ -2,7 +2,7 @@
 ## Architecture information
 Hardware development
 
-[Firmware development](#firmware_development)
+[[Firmware development|Firmware development]]
 
 Software development
 
